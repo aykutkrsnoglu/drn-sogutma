@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drnsogutma.com/sitemap.xml
